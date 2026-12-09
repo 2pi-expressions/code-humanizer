@@ -1,0 +1,12 @@
+# SPDX-FileCopyrightText: 2026 The Code Humanizer Authors
+# SPDX-License-Identifier: Apache-2.0
+
+version = 1
+
+# Default for project files, including exact fixtures and non-commentable files.
+# An existing file notice takes precedence.
+[[annotations]]
+path = "**"
+precedence = "closest"
+SPDX-FileCopyrightText = "2026 The Code Humanizer Authors"
+SPDX-License-Identifier = "Apache-2.0"
