@@ -39,4 +39,4 @@ AI coding agents start at [AGENTS.md](AGENTS.md). [CLAUDE.md](CLAUDE.md) links t
 
 [The story behind Code Humanizer](docs/provenance.md)
 
-[Build and release](docs/releasing.md)
+[Build and release](docs/contributors/releasing.md)
